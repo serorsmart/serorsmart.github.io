@@ -238,6 +238,28 @@ nav a:hover {
   grid-row: 1;
 }
 
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #243247;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+  margin: 8px 0 16px;
+}
+.project-link:hover,
+.project-link:focus-visible {
+  background-color: #00bcd4;
+  color: #243247;
+}
+.project-link:focus-visible {
+  outline: 3px solid #243247;
+  outline-offset: 3px;
+}
+
 #skills {
   grid-area: skl;
   color: #243247;

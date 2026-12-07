@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Asimovian&family=Audiowide&family=Cherry+Cream+Soda&family=Felipa&family=Limelight&family=MedievalSharp&family=Mouse+Memoirs&family=Tangerine:wght@400;700&family=Uncial+Antiqua&display=swap" rel="stylesheet"> 
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/jquerry.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <title>Fork &amp; Flame | Portfolio Demo</title>
+</head>
+<body id="top" onresize="restMobileNav();">
+   <div id="logo">
+    <a href="index.html" title="Food Delivery">
+      <img src="assets/images/logo2.png" alt="logo"></a>
+   </div>
+   <div id="hamburger" onclick="togglemenu();">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+   </div>
+   <div id="mobileNav">
+    <a href="#top" title="home">home</a><br>
+  <a href="#about" title="about">about</a><br>
+  <a href="#menu" title="menu">menu</a><br>
+  <a href="#contact" title="contact">contact</a>
+   <div id="mobileSocial">
+     <a href="https://www.twitter.com" target="_blank" title="twitter">
+    <img src="assets/images/twitterIcon.png" alt="twitter">
+</a>
+<a href="https://www.codepen.io" target="_blank" title="codepen">
+    <img src="assets/images/codepenIcon.png" alt="codepen">
+</a>
+<a href="https://www.dragonbit.io" target="_blank" title="dragonbit">
+    <img src="assets/images/dragonbitIcon.png" alt="dragonbit">
+</a>
+<a href="https://www.linkedin.com" target="_blank" title="linkedin">
+    <img src="assets/images/linkedInIcon.png" alt="linkedin">
+</a>
+   </div>
+   </div>
+ <nav>
+  <div class="nav-links">
+    <a href="#top" title="home">home</a> |
+    <a href="#about" title="about">about</a> |
+    <a href="#menu" title="menu">menu</a> |
+    <a href="#contact" title="contact">contact</a>
+  </div>
+   <div id="social">
+     <a href="https://www.twitter.com" target="_blank" title="twitter">
+    <img src="assets/images/twitterIcon.png" alt="twitter">
+</a>
+<a href="https://www.codepen.io" target="_blank" title="codepen">
+    <img src="assets/images/codepenIcon.png" alt="codepen">
+</a>
+<a href="https://www.dragonbit.io" target="_blank" title="dragonbit">
+    <img src="assets/images/dragonbitIcon.png" alt="dragonbit">
+</a>
+<a href="https://www.linkedin.com" target="_blank" title="linkedin">
+    <img src="assets/images/linkedInIcon.png" alt="linkedin">
+</a>
+   </div>
+</nav> 
+ <header></header>
+ <main>
+  <section id="about">
+    <h1>ABOUT</h1>
+    <img src="assets/images/about1.png" alt="about1" class="thumb">
+    <img src="assets/images/about2.png" alt="about2" class="thumb">
+    <img src="assets/images/about3.png" alt="about3" class="thumb">
+    <img src="assets/images/about4.png" alt="about4" class="thumb">
+    <p> At Fork & Flame, we believe that great food has the power to bring people together. Every meal we serve is prepared with passion, using fresh ingredients, bold flavors, and recipes crafted to create unforgettable dining experiences.
+
+Our talented chefs combine culinary expertise with quality ingredients to prepare everything from our signature gourmet burgers and handcrafted pizzas to fresh salads, pasta, and family favorites. Every dish is cooked to order, ensuring that every bite is as fresh and flavorful as possible..</p>
+  </section>
+   <div id="menu">
+    <h1>Menu</h1>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="assets/images/menu1.png" alt="menu 1">
+        <p>Flame Classic Burger<br>Grilled Angus beef, cheddar cheese, lettuce, tomato, onions, pickles, and our signature Fork & Flame sauce.</p>
+      </div>
+      <div class="menu-item">
+        <img src="assets/images/menu2.png" alt="Menu 2">
+        <p>Margherita Supreme<br>Fresh mozzarella, basil, tomato sauce, and olive oil.<br>Pepperoni Feast<br>Loaded with premium pepperoni and mozzarella cheese.</p>
+      </div>
+      <div class="menu-item">
+        <img src="assets/images/menu3.png" alt="menu 3">
+        <p>Creamy Chicken Alfredo<br>Tender grilled chicken served with creamy Alfredo sauce and fettuccine pasta.<br>Spaghetti Bolognese<br>Traditional Italian meat sauce served over perfectly cooked spaghetti.</p>
+      </div>
+      <div class="menu-item">
+        <img src="assets/images/menu4.png" alt="menu 4">
+        <p>Caesar Salad<br>Crisp romaine lettuce, parmesan cheese, croutons, and Caesar dressing.<br>Garden Fresh Salad<br>Mixed greens, cucumbers, tomatoes, carrots, peppers, and house vinaigrette.</p>
+      </div>
+    </div>
+   </div>
+
+  <section id="contact">
+    <h1>Contact</h1>
+    <form class="contactForm" onsubmit="return false;">
+      <h2>Contact Us</h2>
+      <p>This is a student web design demo. No real orders or messages are collected.</p>
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Enter a sample name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Enter a sample email" required>
+      <label for="reason">Reason for Contact</label>
+      <select id="reason" required>
+        <option value="">select reason...</option>
+        <option value="complaint">Past Order</option>
+        <option value="Orders">New Order</option>
+        <option value="feedback">Feedback</option>
+      </select>
+      <label for="message">Message</label>
+      <textarea id="message" placeholder="Type a sample message here" required></textarea>
+      <button type="submit">Try demo form</button>
+      <p id="demoStatus" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+ </main>
+ <footer>
+  &copy; 2026 SERORSMART &mdash; Student web development portfolio project.
+ </footer>
+</body>
+</html>
